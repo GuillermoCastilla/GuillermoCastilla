@@ -1,24 +1,31 @@
-### Hi there 👋, I'm Guillermo Castilla!
+### Hi, I'm Guillermo Castilla 👋
 
-🎓 **Computer Science Student** | 9.0/10 GPA
-🌍 **Seeking a Backend/Software Engineering Internship** in Europe (Starting Feb 2027)
-🇪🇺 **Fully funded by an EU Erasmus+ Grant** (Zero cost/paperwork for the host company)
+**Java Backend Developer** focused on clean architecture, relational databases, and scalable REST APIs.  
+Currently completing my Higher National Diploma in Multiplatform App Development (**DAM**, 9.0/10 GPA) and joining **Inerza** as a Software Engineering Intern in February 2027.
 
 ---
 
-### 👨‍💻 About Me
-- 💻 **Tech Stack:** Java, Kotlin, Python, Spring Boot, SQL, Git.
-- 📈 **Domain Interest:** Fintech, algorithmic trading, and scalable B2B backend systems.
-- 🗣️ **Languages:** Native Spanish, Fluent English (C1).
-- 💼 **Background:** 8 years of professional non-tech experience, bringing maturity, advanced communication skills, and a strong work ethic to engineering teams.
+### 🛠️ Tech Stack
+- **Backend:** Java 21, Spring Boot, Hibernate / JPA, Flyway, REST APIs
+- **Databases:** PostgreSQL, MySQL, SQL
+- **Other Languages:** Kotlin (Android / Jetpack Compose), Python
+- **Tools & Practices:** Git, Maven, JUnit 5, Mockito, Hexagonal Architecture, Docker (basics)
+
+---
 
 ### 🚀 Featured Projects
-- 📉 **Algorithmic Trading Bots (Python):** Developed `forex_bot` and `swing_bot` for automated market analysis, backtesting, and execution.
-- 📱 **TelePass (Kotlin):** Advanced application development showcasing modern architecture.
-- 🚦 **Semaforo (Java):** Implementation of concurrency and core backend concepts.
+- **[BookingFlow](https://github.com/GuillermoCastilla/bookingflow)** — Booking & scheduling backend built with **Java 21, Spring Boot 3.4, PostgreSQL, Flyway**, and **Hexagonal Architecture (Ports & Adapters)** with isolated domain & application unit tests.
+- **[Formula1Fantasy](https://github.com/GuillermoCastilla/Formula1Fantasy)** — Android fantasy motorsport app built with **Kotlin & Jetpack Compose**.
+- **[TelePass](https://github.com/GuillermoCastilla/TelePass)** — Mobile application in **Kotlin** focused on clean architecture and modern UI patterns.
 
 ---
 
-### 📫 How to reach me
-- **LinkedIn:** [Pega tu enlace de LinkedIn aquí]
-- **Email:** [Escribe tu correo aquí]
+### 🌍 Languages
+- **Spanish:** Native
+- **English:** Fluent (B2/C1)
+
+---
+
+### 📫 Contact
+- **LinkedIn:** [linkedin.com/in/guillermo-castilla](https://www.linkedin.com/in/guillermo-castilla/)
+- **GitHub:** [github.com/GuillermoCastilla](https://github.com/GuillermoCastilla)
